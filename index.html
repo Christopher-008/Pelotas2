@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BallFun - Venta de Pelotas</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Arial', sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#ff512f,#dd2476,#4776e6);
+    min-height:100vh;
+    color:white;
+}
+
+header{
+    text-align:center;
+    padding:40px;
+}
+
+header h1{
+    font-size:3.5rem;
+    text-shadow:3px 3px 10px black;
+}
+
+header p{
+    font-size:1.2rem;
+    margin-top:10px;
+}
+
+.productos{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:30px;
+    padding:30px;
+}
+
+.tarjeta{
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(10px);
+    width:300px;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 0 20px rgba(255,255,255,0.5);
+    transition:0.4s;
+}
+
+.tarjeta:hover{
+    transform:translateY(-10px) scale(1.05);
+}
+
+.tarjeta img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.info{
+    padding:20px;
+    text-align:center;
+}
+
+.info h2{
+    color:#ffe600;
+}
+
+.precio{
+    font-size:2rem;
+    font-weight:bold;
+    margin:15px 0;
+}
+
+button{
+    background:#ffe600;
+    color:black;
+    border:none;
+    padding:12px 25px;
+    border-radius:30px;
+    font-size:1rem;
+    cursor:pointer;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#ff9800;
+    transform:scale(1.1);
+}
+
+.beneficios{
+    width:90%;
+    margin:auto;
+    background:rgba(255,255,255,0.15);
+    padding:25px;
+    border-radius:20px;
+    margin-top:20px;
+    box-shadow:0 0 15px rgba(255,255,255,0.4);
+}
+
+.beneficios h2{
+    text-align:center;
+    color:#ffe600;
+    margin-bottom:15px;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+    background:rgba(0,0,0,0.3);
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>⚽ BALLFUN ⚽</h1>
+    <p>¡Las mejores pelotas para divertirte con tus amigos!</p>
+</header>
+
+<section class="productos">
+
+    <div class="tarjeta">
+        <img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=800" alt="Pelota de fútbol">
+        <div class="info">
+            <h2>Pelota de Fútbol</h2>
+            <p>Ideal para partidos y entrenamientos.</p>
+            <div class="precio">$120 MXN</div>
+            <button>Comprar</button>
+        </div>
+    </div>
+
+    <div class="tarjeta">
+        <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?w=800" alt="Pelota de baloncesto">
+        <div class="info">
+            <h2>Pelota de Básquetbol</h2>
+            <p>Perfecta para la cancha.</p>
+            <div class="precio">$150 MXN</div>
+            <button>Comprar</button>
+        </div>
+    </div>
+
+    <div class="tarjeta">
+        <img src="https://images.unsplash.com/photo-1612872087720-bb876e2e67d1?w=800" alt="Pelota de voleibol">
+        <div class="info">
+            <h2>Pelota de Voleibol</h2>
+            <p>Ligera y resistente.</p>
+            <div class="precio">$130 MXN</div>
+            <button>Comprar</button>
+        </div>
+    </div>
+
+</section>
+
+<section class="beneficios">
+    <h2>🌟 ¿Por qué comprar con nosotros?</h2>
+    <ul>
+        <li>✅ Materiales resistentes.</li>
+        <li>✅ Diseños llamativos.</li>
+        <li>✅ Excelente calidad.</li>
+        <li>✅ Perfectas para la escuela y el deporte.</li>
+        <li>✅ Precios accesibles.</li>
+    </ul>
+</section>
+
+<footer>
+    <h3>Proyecto Escolar de Venta de Pelotas</h3>
+    <p>CECyTE | Diversión y deporte para todos</p>
+</footer>
+
+</body>
+</html>
